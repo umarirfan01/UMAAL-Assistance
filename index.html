@@ -8,40 +8,52 @@
 
     <title>UMAAL Assistant</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style/style.css">
 </head>
 
 <body>
+    <header>
+        <h1>UMAAL Assistant</h1>
+        <p>Your Smart Companion for Everyday Technology.</p>
+    </header>
 
 
-<header>
-    <h1>UMAAL Assistant</h1>
-    <p>Online | Ready to help</p>
-</header>
+        <main>
 
-<main>
-    <section>
-        <h2>Welcome to UMAAL</h2>
-        <p>How can I help you today?</p>
-    </section>
+        <!-- Welcome Section -->
+        <section>
+            <h2>Welcome to UMAAL</h2>
 
-    <div id="chat-box">
-        <!-- Messages will appear here -->
-    </div>
+            <p>
+                Hello! I'm UMAAL Assistant.
+                How can I help you today?
+            </p>
+        </section>
 
-    <div>
-        <input
-            type="text"
-            id="user-input"
-            placeholder="Ask UMAAL Assistant..."
-        >
+        <div id="chat-box">
 
-        <button id="send-btn">Send</button>
-    </div>
-</main>
+        </div>
 
 
-    <script src="script.js"></script>
+        <!-- User Input Area -->
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask UMAAL Assistant..."
+                aria-label="Type your message"
+            >
+
+            <button id="send-btn" type="button">
+                Send
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="./script/script.js"></script>
 
 </body>
 
