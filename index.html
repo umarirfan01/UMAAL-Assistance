@@ -1,60 +1,48 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>UMAAL Assistant</title>
-
-    <link rel="stylesheet" href="./style/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UMAAL Assistant | Standalone Chatbot</title>
+    <link rel="stylesheet" href="./style/style.css" />
 </head>
-
 <body>
-    <header>
-        <h1>UMAAL Assistant</h1>
-        <p>Your Smart Companion for Everyday Technology.</p>
+  <main class="chat-page">
+    <header class="chat-header">
+      <div class="brand-wrap">
+        <div class="avatar">U</div>
+        <div>
+          <h1>UMAAL Assistant</h1>
+          <p>● Sandbox Mode • UMAAL Technologies (Est. 2026)</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="btn-ghost" type="button" id="clearChatBtn">Clear Chat</button>
+        <a class="btn-ghost" href="./index.html">Back to Site</a>
+      </div>
     </header>
 
+    <section class="chat-messages" id="chatMessages">
+      <div class="msg bot-msg">
+        Assalam-o-Alaikum! Yeh <b>UMAAL Assistant</b> ka standalone test page hai. Products, prices, warranty, billing, ya WhatsApp ke baare mein pooch kar replies check karein.
+      </div>
+    </section>
 
-        <main>
+    <div class="quick-bar">
+      <button type="button" onclick="askBot('Products')">Products</button>
+      <button type="button" onclick="askBot('Prices')">Prices</button>
+      <button type="button" onclick="askBot('Warranty')">Warranty</button>
+      <button type="button" onclick="askBot('Billing')">Billing</button>
+      <button type="button" onclick="askBot('WhatsApp')">WhatsApp</button>
+    </div>
 
-        <!-- Welcome Section -->
-        <section>
-            <h2>Welcome to UMAAL</h2>
+    <form class="chat-form" id="chatForm">
+      <input id="chatInput" type="text" placeholder="Type a question to test..." autocomplete="off" required />
+      <button type="submit">Send</button>
+    </form>
+  </main>
 
-            <p>
-                Hello! I'm UMAAL Assistant.
-                How can I help you today?
-            </p>
-        </section>
-
-        <div id="chat-box">
-
-        </div>
-
-
-        <!-- User Input Area -->
-        <div class="input-area">
-
-            <input
-                type="text"
-                id="user-input"
-                placeholder="Ask UMAAL Assistant..."
-                aria-label="Type your message"
-            >
-
-            <button id="send-btn" type="button">
-                Send
-            </button>
-
-        </div>
-
-    </main>
-
-    <script src="./script/script.js"></script>
-
+  <script src="./script/script.js"></script>
 </body>
-
 </html>
