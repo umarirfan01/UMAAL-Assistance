@@ -30,8 +30,3 @@ Yeh **UMAAL Technologies** (Est. 2026) ka standalone rule-based chatbot interfac
 - **Billing Web:** [bills-web-ft-umaal-technology-12uqbgp2q.vercel.app](https://bills-web-ft-umaal-technology-12uqbgp2q.vercel.app/)
 - **WhatsApp:** [wa.me/923126211236](https://wa.me/923126211236)
 - **Email:** `umarirfan01autotech@gmail.com`
-
-## Code Cleanup Tips
-
-- `query.toLowerCase()` pehle hi text lowercase kar deta hai, isliye `"HI"`, `"BILL"` jaise uppercase duplicates hata sakte hain.
-- Plurals (`watches`, `earbuds`, `prices`) aur baad mein API integration ke waqt `innerHTML` ki jagah safe rendering ka khayal rakhna.
